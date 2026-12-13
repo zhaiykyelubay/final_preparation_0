@@ -52,7 +52,7 @@ spec:
             failureThreshold: 30
           readinessProbe:
             httpGet:
-              path: /healthz
+              path: /readiness-broken
               port: http
             periodSeconds: 5
             failureThreshold: 3
